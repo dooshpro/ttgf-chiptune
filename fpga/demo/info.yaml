@@ -1,0 +1,42 @@
+project:
+  title: "ttgf-chiptune"
+  author: "dooshpro"
+  description: "eight note chiptune piano"
+  language: "Verilog"
+  clock_hz: 50000000
+  tiles: "1x1"
+
+  top_module: "tt_um_dooshpro_chiptune_fpga"
+
+  source_files:
+    - "chiptune_fpga.v"
+
+pinout:
+  ui[0]: "C4"
+  ui[1]: "D4"
+  ui[2]: "E4"
+  ui[3]: "F4"
+  ui[4]: "G4"
+  ui[5]: "A4"
+  ui[6]: "B4"
+  ui[7]: "C5"
+
+  uo[0]: ""
+  uo[1]: ""
+  uo[2]: ""
+  uo[3]: ""
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: "AUDIO_OUT"
+
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6

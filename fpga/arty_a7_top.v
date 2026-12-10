@@ -10,7 +10,7 @@ module arty_a7_top (
 );
     //sw0-sw3 = c4, d4, e4, f4
     //btn0-3 = g4, a4, b4, c5
-    wire [7:0] keys = {btn, sw};
+    wire [7:0] keys = 8'b00000001;
 
     chiptune_fpga #(
         .CLK_HZ(100_000_000),
